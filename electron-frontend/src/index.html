@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Pet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Left Sidebar -->
+        <div id="sidebar">
+            <!-- Stats Section -->
+            <div id="stats-section">
+                <div id="stats">
+                    <div class="stat">
+                        <span>Hunger:</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill hunger" style="width: 50%"></div>
+                        </div>
+                        <span class="stat-value">50</span>
+                    </div>
+                    <div class="stat">
+                        <span>Energy:</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill energy" style="width: 75%"></div>
+                        </div>
+                        <span class="stat-value">75</span>
+                    </div>
+                    <div class="stat">
+                        <span>Clean:</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill clean" style="width: 80%"></div>
+                        </div>
+                        <span class="stat-value">80</span>
+                    </div>
+                    <div class="stat">
+                        <span>Happy:</span>
+                        <div class="stat-bar">
+                            <div class="stat-fill happy" style="width: 60%"></div>
+                        </div>
+                        <span class="stat-value">60</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Room Maintenance Section -->
+            <div id="maintenance-section">
+                <button id="refill-food-btn" class="maintenance-btn">Refill Food</button>
+                <button id="clean-bed-btn" class="maintenance-btn">Clean Bed</button>
+                <button id="fix-toy-btn" class="maintenance-btn">Fix Carpet</button>
+            </div>
+
+            <!-- Decoration Section -->
+            <div id="decoration-section">
+                <div class="decoration-menu">
+                    <button id="decorate-btn" class="control-btn">Decorate Room</button>
+                    <div id="decoration-items" class="dropdown-menu">
+                        <button class="menu-item" data-decoration="clock">Place Clock</button>
+                        <button class="menu-item" data-decoration="remove">Remove Decorations</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chat History Section -->
+            <div id="chat-history-section">
+                <div id="chat-history"></div>
+            </div>
+
+            <!-- Chat Section -->
+            <div id="chat-section">
+                <input type="text" id="chat-input" placeholder="Type message and press Enter..." maxlength="50">
+            </div>
+
+            <!-- AI Settings Section -->
+            <div id="ai-settings-section">
+                <div class="setting">
+                    <label>Think Rate:</label>
+                    <input type="range" id="ai-frequency-slider" min="1" max="30" value="3" step="1">
+                    <span id="ai-frequency-value">3s</span>
+                </div>
+                <div id="dev-controls">
+                    <button id="edit-btn" class="control-btn">🏘️ Edit Mode</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Room Area -->
+        <div id="room">
+            <!-- Mood Display -->
+            <div id="mood-display">
+                <div id="mood-emoji">😊</div>
+                <div id="mood-bar-container">
+                    <div id="mood-bar">
+                        <div id="mood-fill" style="width: 75%"></div>
+                    </div>
+                    <span id="mood-text">Happy</span>
+                </div>
+            </div>
+
+            <!-- Room Items -->
+            <div id="bed" class="room-item">
+                <div class="item-sprite bed-sprite"></div>
+                <div class="item-status">
+                    <div class="status-bar">
+                        <div class="status-fill bed-cleanliness" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="bowl" class="room-item">
+                <div class="item-sprite bowl-sprite"></div>
+                <div class="item-status">
+                    <div class="status-bar">
+                        <div class="status-fill food-level" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="carpet" class="room-item">
+                <div class="item-sprite toy-sprite"></div>
+                <div class="item-status">
+                    <div class="status-bar">
+                        <div class="status-fill toy-condition" style="width: 90%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pet -->
+            <div id="pet">
+                <div class="pet-sprite"></div>
+            </div>
+
+            <!-- Thought/Speech Bubbles -->
+            <div id="thought-bubble" class="bubble"></div>
+            <div id="speech-bubble" class="bubble speech"></div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

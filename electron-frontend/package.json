@@ -1,0 +1,35 @@
+{
+  "name": "ai-pet-electron",
+  "version": "1.0.0",
+  "description": "AI Pet desktop app built with Electron",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "dist": "electron-builder --publish=never"
+  },
+  "keywords": ["ai", "pet", "electron", "desktop"],
+  "author": "AI Pet Dev",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.0"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "node-fetch": "^3.3.0"
+  },
+  "build": {
+    "appId": "com.example.aipet",
+    "productName": "AI Pet",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "node_modules/**/*"
+    ]
+  }
+}
