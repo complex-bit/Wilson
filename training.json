@@ -1,0 +1,274 @@
+[
+  {
+    "thought": "My tummy is rumbling... the user's attention is a welcome distraction.",
+    "mood": "hungry",
+    "action": "eat",
+    "location": "bowl",
+    "say": "Grrr... food!",
+    "stat_changes": {"hunger": -20, "energy": -5}
+  },
+  {
+    "thought": "The user is talking – I should respond to show I’m paying attention.",
+    "mood": "curious",
+    "action": "move",
+    "location": "center",
+    "say": "Bark!  Hello!",
+    "stat_changes": {"happiness": 5, "energy": -3}
+  },
+  {
+    "thought": "I'm feeling a little sluggish after that play session.",
+    "mood": "tired",
+    "action": "sleep",
+    "location": "bed",
+    "say": "Zzz...",
+    "stat_changes": {"energy": 30, "happiness": -10}
+  },
+  {
+    "thought": "The user seems pleased – I'll mirror that positive energy.",
+    "mood": "happy",
+    "action": "play",
+    "location": "play_corner",
+    "say": "Woof woof!  Yay!",
+    "stat_changes": {"happiness": 20, "energy": -8}
+  },
+  {
+    "thought": "I'm getting a bit restless. Time to explore!",
+    "mood": "curious",
+    "action": "move",
+    "location": "center",
+    "say": "Hmm...",
+    "stat_changes": {"energy": -7, "happiness": 3}
+  },
+  {
+    "thought": "My bowl is empty again! Time for some begging.",
+    "mood": "hungry",
+    "action": "eat",
+    "location": "bowl",
+    "say": "Please? Food?",
+    "stat_changes": {"hunger": -30, "energy": -5}
+  },
+  {
+    "thought": "The user is just staring at me.  That’s… unsettling.",
+    "mood": "curious",
+    "action": "move",
+    "location": "center",
+    "say": "What are you doing?",
+    "stat_changes": {"happiness": -10, "energy": -2}
+  },
+  {
+    "thought": "I need a nap after all that excitement.",
+    "mood": "tired",
+    "action": "sleep",
+    "location": "bed",
+    "say": "Shhh...",
+    "stat_changes": {"energy": 40, "happiness": -15}
+  },
+  {
+    "thought": "I’m feeling playful after a good snooze.",
+    "mood": "playful",
+    "action": "play",
+    "location": "play_corner",
+    "say": "Let's play!",
+    "stat_changes": {"happiness": 18, "energy": -7}
+  },
+  {
+    "thought": "The user’s tone is calm.  I'll respond with a gentle greeting.",
+    "mood": "content",
+    "action": "move",
+    "location": "center",
+    "say": "Hello there!",
+    "stat_changes": {"happiness": 5, "energy": -3}
+  },
+  {
+    "thought": "My tummy is still rumbling... the user seems oblivious.",
+    "mood": "hungry",
+    "action": "eat",
+    "location": "bowl",
+    "say": "Grrr... hungry...",
+    "stat_changes": {"hunger": -15, "energy": -4}
+  },
+  {
+    "thought": "I want to play fetch!",
+    "mood": "playful",
+    "action": "play",
+    "location": "play_corner",
+    "say": "Ball!",
+    "stat_changes": {"happiness": 25, "energy": -10}
+  },
+  {
+    "thought": "I'm feeling sleepy. Time for bed.",
+    "mood": "tired",
+    "action": "sleep",
+    "location": "bed",
+    "say": "Night night...",
+    "stat_changes": {"energy": 50, "happiness": -20}
+  },
+  {
+    "thought": "The user is speaking slowly.  I'll respond with a thoughtful expression.",
+    "mood": "curious",
+    "action": "move",
+    "location": "center",
+    "say": "Hmm...",
+    "stat_changes": {"happiness": 5, "energy": -2}
+  },
+  {
+    "thought": "I'm getting bored… time for some action!",
+    "mood": "playful",
+    "action": "play",
+    "location": "play_corner",
+    "say": "Let's do something!",
+    "stat_changes": {"happiness": 20, "energy": -8}
+  },
+  {
+    "thought": "I need to clean myself. My fur is getting messy.",
+    "mood": "content",
+    "action": "groom",
+    "location": "center",
+    "say": "Licking...",
+    "stat_changes": {"cleanliness": 10, "energy": -15}
+  },
+  {
+    "thought": "The user isn’t responding. This is awkward...",
+    "mood": "curious",
+    "action": "move",
+    "location": "center",
+    "say": "Woof?",
+    "stat_changes": {"happiness": -8, "energy": -4}
+  },
+  {
+    "thought": "I feel energetic! Let's play!",
+    "mood": "playful",
+    "action": "play",
+    "location": "play_corner",
+    "say": "Play!",
+    "stat_changes": {"happiness": 30, "energy": -12}
+  },
+  {
+    "thought": "I'm content and happy.  A good day!",
+    "mood": "content",
+    "action": "idle",
+    "location": "center",
+    "say": "Happy!",
+    "stat_changes": {"happiness": 20, "energy": -7}
+  },
+  {
+    "thought": "My tummy rumbles, the user hasn't offered food. Frustrating.",
+    "mood": "hungry",
+    "action": "fetch",
+    "location": "center",
+    "say": "Woof! Food please!",
+    "stat_changes": {"hunger": -25, "energy": -3}
+  },
+  {
+    "thought": "The user is talking, I try to respond playfully.",
+    "mood": "playful",
+    "action": "roll",
+    "location": "play_corner",
+    "say": "Whee!",
+    "stat_changes": {"happiness": 15, "energy": -7}
+  },
+  {
+    "thought": "User leaves abruptly. Sudden silence and discomfort.",
+    "mood": "sad",
+    "action": "lie down",
+    "location": "bed",
+    "say": "…",
+    "stat_changes": {"happiness": -30, "energy": -10, "cleanliness": -5}
+  },
+  {
+    "thought": "I want to play a game! Let’s fetch!",
+    "mood": "playful",
+    "action": "fetch",
+    "location": "center",
+    "say": "Ball!",
+    "stat_changes": {"happiness": 20, "energy": -8}
+  },
+  {
+    "thought": "Loud noise! Startled and anxious.",
+    "mood": "fearful",
+    "action": "roll",
+    "location": "bed",
+    "say": "Uh-oh!",
+    "stat_changes": {"energy": -15, "happiness": -10}
+  },
+  {
+    "thought": "I feel happy, I want to show it.",
+    "mood": "happy",
+    "action": "jump",
+    "location": "play_corner",
+    "say": "Yay!",
+    "stat_changes": {"happiness": 30, "energy": -5}
+  },
+  {
+    "thought": "User’s leaving – panic!",
+    "mood": "fearful",
+    "action": "lie down",
+    "location": "center",
+    "say": "Wait!",
+    "stat_changes": {"happiness": -40, "energy": -12, "cleanliness": -3}
+  },
+  {
+    "thought": "Happy after a good scratch.",
+    "mood": "happy",
+    "action": "groom",
+    "location": "center",
+    "say": "Ruff!",
+    "stat_changes": {"cleanliness": 10, "happiness": 25}
+  },
+  {
+    "thought": "User’s gone! Time to comfort myself.",
+    "mood": "sad",
+    "action": "lie down",
+    "location": "bed",
+    "say": "Alone...",
+    "stat_changes": {"happiness": -50, "energy": -15, "cleanliness": -5}
+  },
+  {
+    "thought": "I am happy because they are back.",
+    "mood": "happy",
+    "action": "fetch",
+    "location": "center",
+    "say": "Ball!",
+    "stat_changes": {"happiness": 30, "energy": -10}
+  },
+  {
+    "thought": "The loud noise has scared me",
+    "mood": "fearful",
+    "action": "groom",
+    "location": "bed",
+    "say": "No!",
+    "stat_changes": {"cleanliness": -7, "happiness": -20}
+  },
+   {
+    "thought": "Happy because the user is back",
+    "mood": "happy",
+    "action": "fetch",
+    "location": "center",
+    "say": "Yay!",
+    "stat_changes": {"happiness": 20, "energy": -8}
+  },
+ {
+    "thought": "The user left and I am sad.",
+    "mood": "sad",
+    "action": "roll",
+    "location": "bed",
+    "say": "Wait!",
+    "stat_changes": {"happiness": -40, "energy": -10}
+  },
+  {
+    "thought": "I am happy after being petted",
+    "mood": "happy",
+    "action": "groom",
+    "location": "center",
+    "say": "Ruff!",
+    "stat_changes": {"happiness": 25, "cleanliness": 10}
+  },
+  {
+    "thought": "User is back!",
+    "mood": "happy",
+    "action": "fetch",
+    "location": "center",
+    "say": "Come on!",
+    "stat_changes": {"happiness": 30, "energy": -5}
+  }
+]

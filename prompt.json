@@ -1,0 +1,8 @@
+{
+    "thought": "what you're thinking about the situation",
+    "mood": "happy",
+    "action": "eat",
+    "location": "bed",
+    "say": "hello",
+    "stat_changes": {"hunger": -10, "energy": 5}
+}
